@@ -1,2 +1,5 @@
-# skill-r0010-p95
-docx-brief
+# docx-brief
+
+中文 Word 简报生成、排版与校验技能：把项目材料整理成结构化 .docx 简报，附 OOXML 校验工具
+
+下载安装：[skill.zip](https://github.com/chymbyted/skill-r0010-p95/releases/latest/download/skill.zip)
